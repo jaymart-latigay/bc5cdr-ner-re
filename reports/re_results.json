@@ -1,0 +1,126 @@
+{
+  "threshold": 0.8,
+  "gold_dev": {
+    "model": {
+      "precision": 0.6831683168316832,
+      "recall": 0.6818181818181818,
+      "f1": 0.6824925816023739,
+      "tp": 690,
+      "fp": 320,
+      "fn": 322
+    },
+    "baselines": {
+      "abstract co-occurrence": {
+        "precision": 0.19235886713552555,
+        "recall": 1.0,
+        "f1": 0.32265263829108876,
+        "tp": 1012,
+        "fp": 4249,
+        "fn": 0
+      },
+      "same-sentence co-occurrence": {
+        "precision": 0.3092741935483871,
+        "recall": 0.7579051383399209,
+        "f1": 0.4392898052691867,
+        "tp": 767,
+        "fp": 1713,
+        "fn": 245
+      }
+    },
+    "scope_model": {
+      "same_sentence": {
+        "gold": 767,
+        "found": 575,
+        "recall": 0.7496740547588006
+      },
+      "cross_sentence": {
+        "gold": 245,
+        "found": 115,
+        "recall": 0.46938775510204084
+      },
+      "not_a_candidate": 0
+    },
+    "lost_marker_rate": 0.003231324843185706
+  },
+  "gold_test": {
+    "model": {
+      "precision": 0.6787819253438114,
+      "recall": 0.648217636022514,
+      "f1": 0.663147792706334,
+      "tp": 691,
+      "fp": 327,
+      "fn": 375
+    },
+    "baselines": {
+      "abstract co-occurrence": {
+        "precision": 0.19722479185938946,
+        "recall": 1.0,
+        "f1": 0.32946994282182046,
+        "tp": 1066,
+        "fp": 4339,
+        "fn": 0
+      },
+      "same-sentence co-occurrence": {
+        "precision": 0.30899339933993397,
+        "recall": 0.702626641651032,
+        "f1": 0.4292263610315186,
+        "tp": 749,
+        "fp": 1675,
+        "fn": 317
+      }
+    },
+    "scope_model": {
+      "same_sentence": {
+        "gold": 749,
+        "found": 531,
+        "recall": 0.7089452603471295
+      },
+      "cross_sentence": {
+        "gold": 317,
+        "found": 160,
+        "recall": 0.5047318611987381
+      },
+      "not_a_candidate": 0
+    },
+    "lost_marker_rate": 0.004995374653098982
+  },
+  "scope_same_sentence_baseline": {
+    "same_sentence": {
+      "gold": 749,
+      "found": 749,
+      "recall": 1.0
+    },
+    "cross_sentence": {
+      "gold": 317,
+      "found": 0,
+      "recall": 0.0
+    },
+    "not_a_candidate": 0
+  },
+  "e2e_test": {
+    "model": {
+      "precision": 0.6933962264150944,
+      "recall": 0.41369606003752346,
+      "f1": 0.518213866039953,
+      "tp": 441,
+      "fp": 195,
+      "fn": 625
+    },
+    "n_gold": 1066,
+    "n_candidates": 3538,
+    "scope_model": {
+      "same_sentence": {
+        "gold": 474,
+        "found": 342,
+        "recall": 0.7215189873417721
+      },
+      "cross_sentence": {
+        "gold": 197,
+        "found": 99,
+        "recall": 0.5025380710659898
+      },
+      "not_a_candidate": 395
+    },
+    "lost_marker_rate": 0.006783493499152063
+  }
+}

@@ -1,0 +1,55 @@
+lost-marker rate: train 0.313%, dev 0.323%
+W1206 00:08:16.032000 62510 .venv/lib/python3.12/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 41718.72it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.decoder.bias               | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.decoder.weight             | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  epoch 1 step 100/679 loss 0.7123
+  epoch 1 step 200/679 loss 0.6486
+  epoch 1 step 300/679 loss 0.6049
+  epoch 1 step 400/679 loss 0.5733
+  epoch 1 step 500/679 loss 0.5653
+  epoch 1 step 600/679 loss 0.5369
+{'epoch': 1, 'train_loss': 0.5278401007642284, 'dev_threshold': 0.8, 'dev_p': 0.6200345423143351, 'dev_r': 0.7094861660079052, 'dev_f1': 0.6617511520737327}
+  epoch 2 step 100/679 loss 0.3359
+  epoch 2 step 200/679 loss 0.4038
+  epoch 2 step 300/679 loss 0.3490
+  epoch 2 step 400/679 loss 0.3509
+  epoch 2 step 500/679 loss 0.3547
+  epoch 2 step 600/679 loss 0.3708
+{'epoch': 2, 'train_loss': 0.3915701841889856, 'dev_threshold': 0.35, 'dev_p': 0.6269565217391304, 'dev_r': 0.7124505928853755, 'dev_f1': 0.6669750231267345}
+  epoch 3 step 100/679 loss 0.1876
+  epoch 3 step 200/679 loss 0.1769
+  epoch 3 step 300/679 loss 0.2137
+  epoch 3 step 400/679 loss 0.2058
+  epoch 3 step 500/679 loss 0.2387
+  epoch 3 step 600/679 loss 0.2416
+{'epoch': 3, 'train_loss': 0.23805251590279977, 'dev_threshold': 0.5, 'dev_p': 0.6271186440677966, 'dev_r': 0.7312252964426877, 'dev_f1': 0.6751824817518248}
+  epoch 4 step 100/679 loss 0.1185
+  epoch 4 step 200/679 loss 0.1078
+  epoch 4 step 300/679 loss 0.0963
+  epoch 4 step 400/679 loss 0.0988
+  epoch 4 step 500/679 loss 0.1100
+  epoch 4 step 600/679 loss 0.1176
+{'epoch': 4, 'train_loss': 0.11944822392373432, 'dev_threshold': 0.3, 'dev_p': 0.6539855072463768, 'dev_r': 0.7134387351778656, 'dev_f1': 0.6824196597353497}
+  epoch 5 step 100/679 loss 0.0426
+  epoch 5 step 200/679 loss 0.0472
+  epoch 5 step 300/679 loss 0.0466
+  epoch 5 step 400/679 loss 0.0475
+  epoch 5 step 500/679 loss 0.0528
+  epoch 5 step 600/679 loss 0.0582
+{'epoch': 5, 'train_loss': 0.056466136813576505, 'dev_threshold': 0.8, 'dev_p': 0.6831683168316832, 'dev_r': 0.6818181818181818, 'dev_f1': 0.6824925816023739}
+best threshold 0.8
