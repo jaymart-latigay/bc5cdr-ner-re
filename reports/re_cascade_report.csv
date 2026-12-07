@@ -1,0 +1,8 @@
+group,category,count,share
+gold,found,441,0.41369606003752346
+gold,missed: both ids not predicted,69,0.0647279549718574
+gold,missed: chemical id not predicted,158,0.14821763602251406
+gold,missed: classifier,230,0.21575984990619138
+gold,missed: disease id not predicted,168,0.1575984990619137
+predicted,false positive: NER or normalisation concept,40,0.20512820512820512
+predicted,false positive: wrong pair (both concepts gold),155,0.7948717948717948
