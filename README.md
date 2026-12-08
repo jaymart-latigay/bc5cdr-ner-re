@@ -258,9 +258,8 @@ Run commands from the project root so that `from src... import ...` resolves.
 ## Team and credit
 
 A two-person project for DS250.
-
-- **Jaymart Latigay:** 
-- **Francesca Nicole Rivera:** 
+- **Jaymart Latigay:** data parsing and shared schema, exploratory analysis, NER (BiomedBERT and dictionary baseline), MeSH normalisation, NER error analysis, and the NER and dataset parts of the report.
+- **Francesca Nicole Rivera:** relation extraction (candidate generation, baselines, classifier, evaluation with gold and predicted entities, cascade and RE error analysis) and the RE parts of the report.
 
 ## References
 
